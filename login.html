@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hospital Login</title>
+    <link rel="stylesheet" href="./master.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h2 class="title">Welcome Back</h2>
+        <p class="subtitle">Login to your hospital account</p>
+
+        <div class="toggle">
+            <button id="doctorBtn" class="active">Doctor</button>
+            <button id="patientBtn">Patient</button>
+        </div>
+
+        <form id="loginForm">
+            <div class="input-group">
+                <input type="email" id="email" placeholder="Email">
+                <small id="emailError"></small>
+            </div>
+
+            <div class="input-group">
+                <input type="password" id="password" placeholder="Password">
+                <small id="passwordError"></small>
+            </div>
+
+            <button class="main-btn" type="submit">Login</button>
+        </form>
+
+        <a class="reset-link" href="#">Forgot your password?</a>
+
+        <p class="switch">Don't have an account? <a href="register.html">Register</a></p>
+
+    </div>
+
+    <script src="./login.js"></script>
+
+</body>
+
+</html>

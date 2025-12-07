@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hospital Registration</title>
+    <link rel="stylesheet" href="./master.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h2 class="title">Create Account</h2>
+        <p class="subtitle">Join the hospital system</p>
+
+        <div class="toggle">
+            <button id="doctorBtn" class="active">Doctor</button>
+            <button id="patientBtn">Patient</button>
+        </div>
+
+        <form id="registerForm">
+
+            <div class="input-group">
+                <input type="text" id="name" placeholder="Full Name">
+                <small id="nameError"></small>
+            </div>
+
+            <div class="input-group">
+                <input type="email" id="email" placeholder="Email">
+                <small id="emailError"></small>
+            </div>
+
+            <div class="input-group">
+                <input type="password" id="password" placeholder="Password">
+                <small id="passwordError"></small>
+            </div>
+
+            <div class="input-group">
+                <input type="password" id="confirmPassword" placeholder="Confirm Password">
+                <small id="confirmPasswordError"></small>
+            </div>
+
+            <!-- Doctor Only -->
+            <div class="input-group">
+                <select id="specialization">
+                    <option value="">Select Specialization</option>
+                </select>
+                <small id="specializationError"></small>
+            </div>
+
+            <!-- Patient Only -->
+            <div class="input-group patientOnly">
+                <input type="number" id="age" placeholder="Age">
+                <small id="ageError"></small>
+            </div>
+
+            <div class="input-group patientOnly">
+                <select id="gender">
+                    <option value="">Gender</option>
+                    <option value="male">Male</option>
+                    <option value="female">Female</option>
+                </select>
+                <small id="genderError"></small>
+            </div>
+
+            <div class="input-group patientOnly">
+                <input type="text" id="phone" placeholder="Phone Number">
+                <small id="phoneError"></small>
+            </div>
+
+            <button class="main-btn" type="submit">Register</button>
+        </form>
+
+        <p class="switch">Already have an account? <a href="login.html">Login</a></p>
+
+    </div>
+
+    <script src="./register.js"></script>
+
+</body>
+
+</html>

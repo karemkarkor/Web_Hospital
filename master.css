@@ -1,0 +1,119 @@
+/* 🌟 Global Page Background */
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #0a4e53;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* 🌟 Beautiful Glass Card */
+.container {
+    width: 380px;
+    background: rgba(255, 255, 255, 0.17);
+    background: linear-gradient(135deg, #108089, #052035);
+    padding: 30px;
+    border-radius: 15px;
+    backdrop-filter: blur(20px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+    color: #fff;
+    text-align: center;
+}
+
+/* Titles */
+.title {
+    font-size: 26px;
+    font-weight: 700;
+}
+.subtitle {
+    margin-top: -10px;
+    margin-bottom: 20px;
+    opacity: 0.8;
+}
+
+/* 🌟 Toggle Buttons */
+.toggle {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+.toggle button {
+    width: 48%;
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    background: rgba(255, 255, 255, 0.25);
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+    font-weight: 800;
+    font-size: 13px;
+}
+.toggle .active {
+    background: white;
+    color: #052035;
+    font-weight: 800;
+}
+
+/* Inputs */
+.input-group {
+    text-align: left;
+    margin-bottom: 15px;
+}
+input, select {
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    background: rgba(255, 255, 255, 0.85);
+    font-size: 15px;
+    width: 355px;
+    color: #888;
+}
+input:focus, select:focus {
+    box-shadow: 0 0 8px rgba(0, 123, 255, 0.7);
+}
+
+select{
+    width: 378px;    
+}
+
+/* Error message */
+small {
+    color: #ffeb3b;
+    font-size: 12px;
+}
+
+/* Main Button */
+.main-btn {
+    width: 378px;
+    padding: 12px;
+    background: white;
+    color: #052035;
+    font-weight: 800;
+    font-size: 13px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.main-btn:hover {
+    background: #e3e3e3;
+}
+
+/* Links */
+.reset-link, .switch a {
+    color: #fff;
+    text-decoration: underline;
+    opacity: 0.9;
+}
+.switch {
+    margin-top: 10px;
+}
+
+/* Patient fields (hidden by default) */
+.patientOnly {
+    display: none;
+}
